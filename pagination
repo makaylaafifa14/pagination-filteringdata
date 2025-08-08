@@ -1,0 +1,15 @@
+<?php
+
+//menggunakan query builder
+$users = DB::table ('users')->paginate(15);
+
+////menggunakan eloquent
+$users = User::paginate(15);
+
+//-!menampilkan data yang terpaginasi
+//@foreach ($Users as $user)
+  //  <div>{{ $user->name }}</div>
+//@endforeach
+
+//{{ $users->links() }}
+

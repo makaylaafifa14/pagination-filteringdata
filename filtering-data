@@ -1,0 +1,8 @@
+<?php
+
+//mengambil produk dengan harga lebih 100
+$product = Product::where('price', '>', 100)->get();
+
+//mengambil artikel yang diterbitkan pada tanggal 2023-01-01
+
+$articles = Article::where('published_at', '2023-01-01');
